@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Monika Yadav here, my pronouns are she/her
+## Monika Yadav here, my pronouns are she/her
 
 I’m a computer science master’s graduate from USC. I work on retrieval systems and computer vision, and I’m interested in how vision-language models interpret emotion as a scene unfolds and how the disciplines of affect theory, artificial intelligence and neuroscience intersect when looking answers for questions alike.
 
